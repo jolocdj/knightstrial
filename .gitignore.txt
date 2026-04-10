@@ -1,0 +1,18 @@
+# System
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Game / heavy assets
+*.mp3
+*.wav
+*.png
+*.zip
+
+# Unity / engine
+Library/
+Temp/
+Logs/
+*.meta
